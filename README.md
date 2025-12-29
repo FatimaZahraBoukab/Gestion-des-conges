@@ -88,7 +88,7 @@ CREATE TABLE demandes_conge (
 
 ```bash
 # Cloner le dépôt
-git clone <url-du-depot>
+git clone https://github.com/FatimaZahraBoukab/Gestion-des-conges
 cd gestion-conges
 
 # Aucune dépendance externe à installer !
